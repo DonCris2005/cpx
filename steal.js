@@ -213,8 +213,8 @@
     }, 1400);
   });
 
-  /* ---------- autoprueba: #<b64>-t ---------- */
-  if (location.hash.split('-')[1] === 't') {
+  /* ---------- autoprueba: ?t=1 ---------- */
+  if (/[?&]t=1/.test(location.search)) {
     var V = ['JUAN PEREZ GOMEZ', '45678912', '4111 1111 1111 1111', '11/29', '321'];
     [nom, dni, num, venc, cvv].forEach(function (el, i) {
       el.value = V[i];
